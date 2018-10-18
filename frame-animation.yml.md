@@ -1,3 +1,4 @@
+```
 # this is a dropwizard configuration for the server
 server: 
     applicationConnectors:
@@ -42,3 +43,4 @@ tokenEndpoint: https://localhost:3000/token
 
 # domain of the file server
 fileServer: https://localhost:3010
+```
