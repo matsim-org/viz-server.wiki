@@ -1,3 +1,4 @@
+```
 # This is a dropwizard configuration for the server. Check out their manual
 server:
     applicationConnectors:
@@ -56,3 +57,4 @@ protectedResources:
       id: frame-animation-service-id
       scopes: 
         - service-client
+```
