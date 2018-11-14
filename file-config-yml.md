@@ -39,44 +39,6 @@ database:
     
 # the repositories to store uploaded files in. Currently storing files on disk or in s3 buckets is possible
 repository:
-    type: s3
-    bucketName: develop-matsim-viz-files
-    tmpUploadDirectory: C:\Users\Janek\projectFileUploads
-    region: "eu-central-1"
-
-# supported visualization types that can be created within the application
-vizTypes:
-    - typeName: Animation
-      requiresProcessing: true
-      endpoint: https://localhost:3020
-      requiredFileKeys:
-        - network 
-        - events 
-        - plans
-      requiredParamKeys: 
-        - snapshotInterval
-
-    - typeName: Network Flows
-      requiresProcessing: false
-      endpoint: null
-      requiredFileKeys: 
-        - network 
-        - events
-      requiredParamKeys: []
-
-    - typeName: Accessibility
-      requiresProcessing: false
-      endpoint: null
-      requiredFileKeys: 
-        - network 
-        - events
-      requiredParamKeys: []
-
-    - typeName: Network Links
-      requiresProcessing: false
-      endpoint: null
-      requiredFileKeys: 
-        - network 
-        - events
-      requiredParamKeys: []
+    type: local
+    uploadDirectory: /path/to/your/projectFileUploads
 ```
