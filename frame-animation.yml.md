@@ -24,6 +24,16 @@ jerseyClient:
         trustStorePassword: 123456
         trustSelfSignedCertificates: true
         verifyHostname: false
+database:
+    driverClass: org.h2.Driver
+    user: sa
+    password: none
+    url: jdbc:h2:mem:db1;DB_CLOSE_DELAY=-1;MVCC=TRUE
+    defaultTransactionIsolation: read-uncommitted
+    properties: 
+        charSet: UTF-8
+        hibernate.dialect: org.hibernate.dialect.H2Dialect
+        hibernate.hbm2ddl.auto: create
 
 # path to store downloaded matsim files at. These will be deleted as soon as visualization data is generated
 tmpFilePath: C:\\Users\\Janek\\fileUploads\\tmpUploads
